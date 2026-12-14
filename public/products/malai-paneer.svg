@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#EAE3D5"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A7C3D"/>
+      <stop offset="100%" stop-color="#2D5726"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="425" width="800" height="175" fill="#DFD5C3"/>
+  <!-- Platter shadow & ceramic plate -->
+  <ellipse cx="400" cy="462" rx="250" ry="38" fill="#B2A690" opacity="0.4"/>
+  <ellipse cx="400" cy="422" rx="255" ry="62" fill="#F2EFE8" stroke="#C5BCA8" stroke-width="3"/>
+  <ellipse cx="400" cy="420" rx="220" ry="48" fill="#E6E1D6"/>
+  <!-- Banana leaf liner -->
+  <path d="M210 422 Q320 358 585 388 Q610 432 500 454 Q290 468 210 422 Z" fill="url(#leaf)" stroke="#1E411A" stroke-width="2"/>
+  <path d="M220 420 Q400 400 578 396" fill="none" stroke="#76A764" stroke-width="2" opacity="0.6"/>
+  <!-- Main creamy paneer block -->
+  <polygon points="245,320 425,290 495,334 315,368" fill="#FFFDF8" stroke="#DDD4C2" stroke-width="2"/>
+  <polygon points="245,320 315,368 315,432 245,384" fill="#F5EFE2" stroke="#DDD4C2" stroke-width="2"/>
+  <polygon points="315,368 495,334 495,398 315,432" fill="#EDE4D1" stroke="#DDD4C2" stroke-width="2"/>
+  <!-- Fresh cut paneer cubes beside the block -->
+  <!-- Cube 1 -->
+  <g transform="translate(472 368)">
+    <polygon points="0,12 42,0 74,16 32,28" fill="#FFFDF8" stroke="#DDD4C2" stroke-width="1.8"/>
+    <polygon points="0,12 32,28 32,68 0,52" fill="#F4EDE0" stroke="#DDD4C2" stroke-width="1.8"/>
+    <polygon points="32,28 74,16 74,56 32,68" fill="#EAE0CC" stroke="#DDD4C2" stroke-width="1.8"/>
+  </g>
+  <!-- Cube 2 -->
+  <g transform="translate(382 396)">
+    <polygon points="0,12 44,0 76,16 32,28" fill="#FFFDF8" stroke="#DDD4C2" stroke-width="1.8"/>
+    <polygon points="0,12 32,28 32,64 0,48" fill="#F4EDE0" stroke="#DDD4C2" stroke-width="1.8"/>
+    <polygon points="32,28 76,16 76,52 32,64" fill="#EAE0CC" stroke="#DDD4C2" stroke-width="1.8"/>
+  </g>
+  <!-- Subtle herb garnish & peppercorns -->
+  <path d="M350 326 Q372 308 395 316 Q374 334 350 326 Z" fill="#3B6E31"/>
+  <path d="M362 324 Q346 300 330 310 Q346 330 362 324 Z" fill="#4A823F"/>
+  <circle cx="560" cy="430" r="4" fill="#3A312B"/>
+  <circle cx="574" cy="424" r="3.5" fill="#3A312B"/>
+</svg>

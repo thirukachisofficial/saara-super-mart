@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#E9E1D2"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5A93B"/>
+      <stop offset="55%" stop-color="#C98216"/>
+      <stop offset="100%" stop-color="#9A5C08"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="430" width="800" height="170" fill="#DDD3C0"/>
+  <ellipse cx="400" cy="468" rx="145" ry="24" fill="#B5A892" opacity="0.45"/>
+  <!-- Wooden cork & neck -->
+  <rect x="366" y="96" width="68" height="44" rx="8" fill="#A67449"/>
+  <rect x="366" y="126" width="68" height="14" fill="#8D5F38"/>
+  <rect x="358" y="138" width="84" height="18" rx="6" fill="#D5BA8A" stroke="#9B7A4A" stroke-width="2"/>
+  <!-- Bottle body -->
+  <path d="M365 156 L435 156 L445 215 Q490 238 492 285 L492 444 Q492 470 462 470 L338 470 Q308 470 308 444 L308 285 Q310 238 355 215 Z" fill="url(#oil)" stroke="#7B4909" stroke-width="3"/>
+  <!-- Highlight on bottle -->
+  <path d="M326 276 Q328 242 365 220 L374 166 L388 166 L380 226 Q350 245 348 282 L348 450 L326 450 Z" fill="url(#glassShine)"/>
+  <!-- Minimalist cream label -->
+  <rect x="330" y="294" width="140" height="114" rx="6" fill="#FAF7F0" stroke="#D7CEBC" stroke-width="2"/>
+  <rect x="342" y="306" width="116" height="90" rx="3" fill="none" stroke="#14532D" stroke-width="1.2" opacity="0.5"/>
+  <!-- Botanical sesame branch illustration on label -->
+  <path d="M400 378 L400 324" stroke="#14532D" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="386" cy="340" rx="10" ry="5" transform="rotate(-30 386 340)" fill="#C98216"/>
+  <ellipse cx="414" cy="336" rx="10" ry="5" transform="rotate(30 414 336)" fill="#C98216"/>
+  <ellipse cx="384" cy="358" rx="11" ry="5.5" transform="rotate(-25 384 358)" fill="#14532D" opacity="0.8"/>
+  <ellipse cx="416" cy="355" rx="11" ry="5.5" transform="rotate(25 416 355)" fill="#14532D" opacity="0.8"/>
+  <circle cx="400" cy="320" r="5" fill="#C98216"/>
+  <!-- Small ceramic dipping bowl with golden oil -->
+  <ellipse cx="568" cy="466" rx="76" ry="14" fill="#B5A892" opacity="0.45"/>
+  <path d="M500 418 Q500 468 568 468 Q636 468 636 418 Z" fill="#EFECE4" stroke="#C8BFA9" stroke-width="2.5"/>
+  <ellipse cx="568" cy="418" rx="68" ry="15" fill="#F8F5ED" stroke="#C8BFA9" stroke-width="2"/>
+  <ellipse cx="568" cy="420" rx="54" ry="10" fill="#D58F1C"/>
+  <!-- Scattered sesame seeds -->
+  <g fill="#E6C994" stroke="#B69155" stroke-width="1">
+    <ellipse cx="220" cy="458" rx="7" ry="4" transform="rotate(20 220 458)"/>
+    <ellipse cx="244" cy="466" rx="7" ry="4" transform="rotate(-15 244 466)"/>
+    <ellipse cx="262" cy="452" rx="6.5" ry="3.8" transform="rotate(40 262 452)"/>
+    <ellipse cx="235" cy="444" rx="6.5" ry="3.8" transform="rotate(-35 235 444)"/>
+    <ellipse cx="276" cy="472" rx="7" ry="4" transform="rotate(10 276 472)"/>
+    <ellipse cx="645" cy="474" rx="7" ry="4" transform="rotate(-20 645 474)"/>
+    <ellipse cx="668" cy="462" rx="6.5" ry="3.8" transform="rotate(35 668 462)"/>
+  </g>
+</svg>

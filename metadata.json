@@ -1,0 +1,6 @@
+{
+  "name": "Saara Super Mart",
+  "description": "Full-stack supermarket e-commerce storefront, POS billing, inventory management, and retail analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
